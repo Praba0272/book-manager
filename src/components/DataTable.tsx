@@ -20,7 +20,7 @@ const DataTable: React.FC<DataTableProps> = ({
   sortBy
 }) => {
   const [currentPage, setCurrentPage] = useState(1);
-  const itemsPerPage = 50;
+  const itemsPerPage = 10;
 
   const filteredAndSortedData = useMemo(() => {
     let filtered = data;
